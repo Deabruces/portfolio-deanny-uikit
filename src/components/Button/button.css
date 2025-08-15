@@ -7,6 +7,10 @@
   font-weight: 600;
   transition: background-color .3s;
 }
+a.btn{
+  text-decoration: none;
+  color: inherit;
+}
 .btn--primary{
   background-color: light-dark(#DDA0DD, #8E44AD);
 }

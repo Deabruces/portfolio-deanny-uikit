@@ -6,7 +6,7 @@ import { Button } from '../components/Button';
 
 // More on how to set up stories at: https://storybook.js.org/docs/writing-stories#default-export
 const meta = {
-  title: 'Example/Button',
+  title: 'Components/Button',
   component: Button,
   parameters: {
     // Optional parameter to center the component in the Canvas. More info: https://storybook.js.org/docs/configure/story-layout
@@ -29,11 +29,19 @@ type Story = StoryObj<typeof meta>;
 export const Primary: Story = {
   args: {
     label: 'Button',
+    type: "primary"
   },
 };
 
 export const Secondary: Story = {
   args: {
     label: 'Button',
+    type: "secondary"
   },
 };
+export const PrimaryHref: Story = {
+  args:{
+    label: 'link',
+    href:'https://google.com',
+  }
+}
