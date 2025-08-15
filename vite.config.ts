@@ -17,7 +17,7 @@ export default defineConfig({
       external: ['react','react/jsx-runtime'],
       input: Object.fromEntries(
         glob.sync('src/components/**/*.{ts,tsx}',{
-          ignore:["src/components/**/*.d.ts"]
+          ignore:["src/components/**/*.d.ts","src/components/**/*.{test,spec}.ts"]
         }).map(file=>[
           path.relative(
             'src/components',
