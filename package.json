@@ -1,5 +1,8 @@
 {
-  "name": "portfolio-deanny-uikit",
+  "name": "@deanny/uikit",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -29,6 +32,7 @@
     "storybook": "^9.1.2",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.39.1",
-    "vite": "^7.1.2"
+    "vite": "^7.1.2",
+    "vite-plugin-dts": "^4.5.4"
   }
 }
